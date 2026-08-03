@@ -1,0 +1,21 @@
+.page-container{
+
+    margin-left:280px;
+
+    margin-top:70px;
+
+    width:calc(100% - 280px);
+
+    min-height:calc(100vh - 70px);
+
+    padding:90px 40px 40px 40px;
+
+    background:#0f172a;
+
+    color:white;
+
+    box-sizing:border-box;
+
+    overflow-x:hidden;
+
+}

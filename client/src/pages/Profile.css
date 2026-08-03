@@ -1,0 +1,80 @@
+.profile-card{
+    max-width:900px;
+    width:100%;
+    margin:40px auto;
+
+    background:#1e293b;
+    color:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.profile-image{
+    width:140px;
+    height:140px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:70px;
+}
+
+.profile-card h1{
+    text-align:center;
+    margin-top:20px;
+    font-size:40px;
+}
+
+.branch{
+    text-align:center;
+    color:#94a3b8;
+    margin-bottom:35px;
+}
+
+.profile-info{
+    margin-top:20px;
+}
+
+.profile-info p{
+    padding:15px 0;
+    border-bottom:1px solid #334155;
+    font-size:18px;
+}
+
+.edit-btn{
+    display:block;
+
+    margin:35px auto 0;
+
+    padding:14px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.edit-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}

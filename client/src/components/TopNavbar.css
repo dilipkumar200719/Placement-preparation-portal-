@@ -1,0 +1,165 @@
+/* ===========================
+   TOP NAVBAR
+=========================== */
+
+.top-navbar {
+    position: fixed;
+    top: 0;
+    left: 200px;                 /* Sidebar width */
+    right: 0;                    /* Better than width:calc() */
+
+    height: 70px;
+
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 25px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.25);
+
+    z-index: 999;
+}
+
+/* ===========================
+   LEFT SIDE
+=========================== */
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    flex:1;
+}
+
+.nav-title{
+    color:white;
+    font-size:20px;
+    font-weight:700;
+
+    white-space:nowrap;
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+
+    gap:20px;
+
+    flex:1;
+}
+
+/* ===========================
+   SEARCH BOX
+=========================== */
+
+.search-box{
+
+    width:280px;
+
+    max-width:100%;
+
+    padding:11px 18px;
+
+    border:none;
+
+    border-radius:25px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+/* ===========================
+   NOTIFICATION
+=========================== */
+
+.notification{
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.notification:hover{
+
+    transform:scale(1.15);
+}
+
+/* ===========================
+   PROFILE
+=========================== */
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+.profile img{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:900px){
+
+    .top-navbar{
+
+        left:180px;
+
+        padding:0 15px;
+    }
+
+    .search-box{
+
+        width:180px;
+    }
+
+    .nav-title{
+
+        font-size:18px;
+    }
+
+}
+
+@media (max-width:700px){
+
+    .search-box{
+
+        display:none;
+    }
+
+}
